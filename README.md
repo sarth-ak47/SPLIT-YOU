@@ -27,6 +27,12 @@ The objective is to guide both the player and the clone to separate exit doors s
 * 🎯 Progressive difficulty curve
 
 ---
+<img width="940" height="525" alt="image" src="https://github.com/user-attachments/assets/0b27be83-4414-44bc-86d9-d805e3f5e59b" />
+<img width="1018" height="569" alt="image" src="https://github.com/user-attachments/assets/af645d7a-4aa5-4522-b032-2ddf06905d0f" />
+<img width="1024" height="559" alt="image" src="https://github.com/user-attachments/assets/5999aba5-d664-4992-a71f-836be0085b33" />
+
+
+
 
 ## 🎮 Controls
 
